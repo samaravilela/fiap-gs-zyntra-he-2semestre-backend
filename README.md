@@ -33,8 +33,8 @@ src/main/java/br/com/fiap/
 1. Configure o banco de dados no arquivo `application.properties`:
 
 ```properties
-quarkus.datasource.username=rm566133
-quarkus.datasource.password=280201
+quarkus.datasource.username=seu_usuario
+quarkus.datasource.password=sua_senha
 quarkus.datasource.jdbc.url=jdbc:oracle:thin:@oracle.fiap.com.br:1521:ORCL
 ```
 
